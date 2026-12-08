@@ -9,10 +9,15 @@
   이모지 하나와 사진 한 장으로 마음과 시간을 나눌 수 있는 가족 전용 공간입니다.
 </p>
 
+<p align="center">
+  <sub>📦 서비스 종료 · 기록 보관용</sub>
+</p>
+
 <br/>
 
 ## 🗓️ Project Period
-- 2025.03 ~ 2025.05 출시 완료
+- 2025.03 ~ 2026.05
+- 현재 서비스 종료, 저장소는 기록 보관용으로 공개 유지
 
 ## 🚀 Key Improvements (Recent Updates)
 - **실시간 동기화 안정화**: WebSocket + Redis Pub/Sub 기반으로 채팅/접속 상태 동기화 개선
